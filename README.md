@@ -31,14 +31,7 @@ A cinematic, config-driven restaurant site. The hero is an 80-frame image sequen
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
 
-#### [Najwa Cuisine](https://najwa-cuisine-rust.vercel.app)
-A family recipe website with passkey (WebAuthn) sign-in, so no passwords at all.
-
-`Next.js` `Supabase` `WebAuthn`
-
-</td>
 <td width="50%" valign="top">
 
 #### [Cervical Cancer Risk Prediction](https://github.com/Sun-Frost/cervical-cancer-risk-prediction)
