@@ -1,16 +1,68 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Sun-Frost/Sun-Frost** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:D4A24C,50:141428,100:6F9BD1&text=SUNFROST&fontColor=F4F1EA&fontSize=62&fontAlignY=38&desc=warm%20design%20·%20cool%20engineering&descAlignY=60&descSize=17&animation=fadeIn" width="100%" />
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3200&pause=900&color=D4A24C&center=true&vCenter=true&width=560&lines=I+build+products+that+feel+premium.;Scroll-driven+canvas+%C2%B7+AI+integrations+%C2%B7+clean+architecture.;From+idea+%E2%86%92+design+%E2%86%92+deploy." alt="typing" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+<br/>
+
+### ✦ selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### [XPand](https://github.com/Sun-Frost/XPand)
+**The resume is dead.** A skill-verified hiring platform with Bronze/Silver/Gold badges, an XP economy, and an AI mock interview that reads your facial expressions and decides whether the good cop or the bad cop asks the next question.
+
+`React` `TypeScript` `Spring Boot` `PostgreSQL` `Gemini Vision` `face-api.js`
+
+</td>
+<td width="50%" valign="top">
+
+#### [Restaurant Template](https://github.com/Sun-Frost/restaurant-template)
+A cinematic, config-driven restaurant site. The hero is an 80-frame image sequence drawn to canvas and scrubbed by scroll, and everything else comes from one typed config folder.
+
+`Next.js 16` `React 19` `Tailwind v4` `Canvas` `Vercel`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [Najwa Cuisine](https://najwa-cuisine-rust.vercel.app)
+A family recipe website with passkey (WebAuthn) sign-in, so no passwords at all.
+
+`Next.js` `Supabase` `WebAuthn`
+
+</td>
+<td width="50%" valign="top">
+
+#### more in the lab
+Browser games, Flutter apps, and experiments in scroll-driven motion and AI tooling.
+
+`Flutter` `Three.js` `Claude` `Gemini`
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### ✦ toolkit
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,java,spring,postgres,supabase,flutter,dart,cpp,git,vercel,figma&theme=dark&perline=15" />
+</p>
+
+<br/>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sun-Frost&layout=compact&hide_border=true&bg_color=0B0A10&title_color=D4A24C&text_color=E9D8F2&langs_count=6" height="150" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:6F9BD1,50:141428,100:D4A24C" width="100%" />
+
+</div>
