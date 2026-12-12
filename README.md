@@ -4,6 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3200&pause=900&color=D4A24C&center=true&vCenter=true&width=560&lines=I+build+products+that+feel+premium.;Scroll-driven+canvas+%C2%B7+AI+integrations+%C2%B7+clean+architecture.;From+idea+%E2%86%92+design+%E2%86%92+deploy." alt="typing" />
 
+<a href="https://linkedin.com/in/farah-amer"><img src="https://img.shields.io/badge/LinkedIn-141428?style=for-the-badge&logo=linkedin&logoColor=6F9BD1" /></a>
+
 </div>
 
 <br/>
@@ -40,10 +42,10 @@ A family recipe website with passkey (WebAuthn) sign-in, so no passwords at all.
 </td>
 <td width="50%" valign="top">
 
-#### more in the lab
-Browser games, Flutter apps, and experiments in scroll-driven motion and AI tooling.
+#### [Cervical Cancer Risk Prediction](https://github.com/Sun-Frost/cervical-cancer-risk-prediction)
+A recall-first triage model that catches **11 of 11 cancers** in the test set using only routine GP features, with no specialist tests. It uses leak-free preprocessing, SMOTE, four tuned models, and a threshold calibrated per model. Graded 100/100.
 
-`Flutter` `Three.js` `Claude` `Gemini`
+`Python` `scikit-learn` `XGBoost` `SMOTE` `Pandas`
 
 </td>
 </tr>
@@ -59,8 +61,15 @@ Browser games, Flutter apps, and experiments in scroll-driven motion and AI tool
 **frontend & motion**<br/>
 <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs&theme=dark" />
 
-**backend & data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,spring,postgres,supabase&theme=dark" />
+**backend & databases**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,postgres,mysql,sqlite,supabase&theme=dark" />
+
+**data & ML**<br/>
+![NumPy](https://img.shields.io/badge/NumPy-141428?style=for-the-badge&logo=numpy&logoColor=6F9BD1)
+![Pandas](https://img.shields.io/badge/Pandas-141428?style=for-the-badge&logo=pandas&logoColor=D4A24C)
+![Seaborn](https://img.shields.io/badge/Seaborn-141428?style=for-the-badge&logoColor=6F9BD1)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-141428?style=for-the-badge&logo=scikitlearn&logoColor=D4A24C)
+![XGBoost](https://img.shields.io/badge/XGBoost-141428?style=for-the-badge&logoColor=6F9BD1)
 
 **mobile**<br/>
 <img src="https://skillicons.dev/icons?i=flutter,androidstudio&theme=dark" />
@@ -77,7 +86,7 @@ Browser games, Flutter apps, and experiments in scroll-driven motion and AI tool
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sun-Frost&layout=compact&hide_border=true&bg_color=0B0A10&title_color=D4A24C&text_color=E9D8F2&langs_count=6" height="150" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sun-Frost&layout=compact&hide_border=true&bg_color=141428&title_color=D4A24C&text_color=E6ECF5&langs_count=6" height="150" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:6F9BD1,50:141428,100:D4A24C" width="100%" />
 
