@@ -4,7 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3200&pause=900&color=D4A24C&center=true&vCenter=true&width=560&lines=I+build+products+that+feel+premium.;Scroll-driven+canvas+%C2%B7+AI+integrations+%C2%B7+clean+architecture.;From+idea+%E2%86%92+design+%E2%86%92+deploy." alt="typing" />
 
-<a href="https://linkedin.com/in/farah-amer"><img src="https://img.shields.io/badge/LinkedIn-141428?style=for-the-badge&logo=linkedin&logoColor=6F9BD1" /></a>
 
 </div>
 
