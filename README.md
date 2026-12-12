@@ -53,9 +53,25 @@ Browser games, Flutter apps, and experiments in scroll-driven motion and AI tool
 
 ### ✦ toolkit
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,java,spring,postgres,supabase,flutter,dart,cpp,git,vercel,figma&theme=dark&perline=15" />
-</p>
+**languages**<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,java,cpp,python,dart,html,css&theme=dark" />
+
+**frontend & motion**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs&theme=dark" />
+
+**backend & data**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,spring,postgres,supabase&theme=dark" />
+
+**mobile**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,androidstudio&theme=dark" />
+
+**tools & ship**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma,bash&theme=dark" />
+
+**AI**<br/>
+![Claude](https://img.shields.io/badge/Claude_API-141428?style=for-the-badge&logo=anthropic&logoColor=D4A24C)
+![Gemini](https://img.shields.io/badge/Gemini-141428?style=for-the-badge&logo=googlegemini&logoColor=6F9BD1)
+![face-api.js](https://img.shields.io/badge/face--api.js-141428?style=for-the-badge&logoColor=D4A24C)
 
 <br/>
 
