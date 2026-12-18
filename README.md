@@ -1,12 +1,45 @@
 <div align="center">
 
-<img src="sunfrost-hero.gif" width="100%" />
+<img src="sunfrost-hero.webp" width="100%" />
 
 <br/><br/>
 
-<a href="https://github.com/Sun-Frost/XPand"><img src="xpand.gif" width="49%" /></a>
-<a href="https://github.com/Sun-Frost/ai-learning-journey"><img src="minigpt.gif" width="49%" /></a>
-<a href="https://github.com/Sun-Frost/cervical-cancer-risk-prediction"><img src="cancer.gif" width="98.5%" /></a>
+<sub>✦ &nbsp; S E L E C T E D &nbsp; W O R K &nbsp; ✦</sub>
+
+<br/><br/>
+
+<h3><a href="https://github.com/Sun-Frost/XPand">XPand</a></h3>
+
+<b>The resume is dead.</b><br/>
+<sub>Skill-verified hiring, an XP economy, and an AI interviewer that reads your face.</sub>
+
+<code>React</code> <code>TypeScript</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Gemini Vision</code>
+
+<br/>
+
+<sub>· &nbsp; · &nbsp; ·</sub>
+
+<h3><a href="https://github.com/Sun-Frost/ai-learning-journey">Mini-GPT</a></h3>
+
+<b>No libraries doing the thinking.</b><br/>
+<sub>Hand-written autograd, language models built layer by layer, a GPT trained from zero on Arabic.</sub>
+
+<code>Python</code> <code>PyTorch</code> <code>NumPy</code>
+
+<br/>
+
+<sub>· &nbsp; · &nbsp; ·</sub>
+
+<h3><a href="https://github.com/Sun-Frost/cervical-cancer-risk-prediction">Cancer Risk</a></h3>
+
+<b>11 of 11 cancers caught.</b><br/>
+<sub>Recall-first triage on routine features only. Leak-free pipeline, thresholds tuned per model.</sub>
+
+<code>scikit-learn</code> <code>XGBoost</code> <code>SMOTE</code>
+
+<br/><br/>
+
+<sub>✦ &nbsp; S T A C K &nbsp; ✦</sub>
 
 <br/><br/>
 
@@ -14,10 +47,7 @@
 
 <br/><br/>
 
-<img src="closing.gif" width="80%" />
-<img width="1000" height="350" alt="sunfrost-hero" src="https://github.com/user-attachments/assets/738a85e6-be83-400e-aaf2-678d196020ff" />
-<img width="600" height="330" alt="xpand" src="https://github.com/user-attachments/assets/7459e47b-97a5-4317-bec3-0c3af5da3ef5" />
-<img width="600" height="330" alt="minigpt" src="https://github.com/user-attachments/assets/33bae8e2-e718-4b2b-8184-b95b0325fb53" />
-<img width="1220" height="330" alt="cancer" src="https://github.com/user-attachments/assets/928484b9-939e-4363-bbfe-e9aac12b14ec" />
-<img width="1000" height="110" alt="closing" src="https://github.com/user-attachments/assets/9ec72a43-0596-4f1e-b96e-69430f322489" />
+<img src="closing.webp" width="100%" />
 
+</div><img width="1000" height="350" alt="sunfrost-hero" src="https://github.com/user-attachments/assets/f498a1b2-bd58-432a-9246-fc4f5a554c19" />
+<img width="1000" height="110" alt="closing" src="https://github.com/user-attachments/assets/80e18a60-a212-4745-996f-595b7d2cf140" />
