@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="sunfrost-hero.webp" width="100%" />
+<img src="https://github.com/user-attachments/assets/f498a1b2-bd58-432a-9246-fc4f5a554c19" width="100%" />
 
 <br/><br/>
 
@@ -47,7 +47,6 @@
 
 <br/><br/>
 
-<img src="closing.webp" width="100%" />
+<img src="https://github.com/user-attachments/assets/80e18a60-a212-4745-996f-595b7d2cf140" width="100%" />
 
-</div><img width="1000" height="350" alt="sunfrost-hero" src="https://github.com/user-attachments/assets/f498a1b2-bd58-432a-9246-fc4f5a554c19" />
-<img width="1000" height="110" alt="closing" src="https://github.com/user-attachments/assets/80e18a60-a212-4745-996f-595b7d2cf140" />
+</div>
