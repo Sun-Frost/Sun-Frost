@@ -1,6 +1,4 @@
-<div align="center">
-<img width="1000" height="350" alt="sunfrost-hero" src="https://github.com/user-attachments/assets/e6c1a988-02ad-49ea-9fe4-cd87f753d92b" />
-
+<img width="1000" height="350" alt="sunfrost-hero" src="https://github.com/user-attachments/assets/8126ddc2-a2d3-46bc-b369-10c255416049" />
 
 <br/>
 
