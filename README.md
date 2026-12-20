@@ -16,13 +16,13 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,threejs,flutter,figma&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,threejs,flutter,figma&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cts%2Ctailwind%2Cthreejs%2Cflutter%2Cfigma&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cts%2Ctailwind%2Cthreejs%2Cflutter%2Cfigma&theme=light" />
   </picture>
   <br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,spring,java,postgres,supabase,python,pytorch&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=nodejs,spring,java,postgres,supabase,python,pytorch&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cspring%2Cjava%2Cpostgres%2Csupabase%2Cpython%2Cpytorch&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=nodejs%2Cspring%2Cjava%2Cpostgres%2Csupabase%2Cpython%2Cpytorch&theme=light" />
   </picture>
 </p>
 
