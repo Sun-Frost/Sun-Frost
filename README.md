@@ -30,13 +30,13 @@
 
 <br/>
 
-### ✺ &nbsp;XPand
+### ✺ &nbsp;[XPand](https://github.com/Sun-Frost/XPand)
 **The resume is dead.** Candidates earn bronze, silver and gold badges through proctored skill tests, then face an AI interviewer that reads their expressions. Companies get a ranked, verified shortlist instead of a pile of CVs.
 
 <sub>`react` `typescript` `spring boot` `java 21` `postgres` `gemini` `face-api.js`</sub>
 
-### ❆ &nbsp;Mini-GPT
-**No libraries doing the thinking.** An autograd engine written by hand, language models built layer by layer, and a GPT trained from zero on Arabic text.
+### ❆ &nbsp;[AI Learning Journey](https://github.com/Sun-Frost/ai-learning-journey)
+**Built from scratch, in Arabic.** An autograd engine with no libraries, language models built layer by layer, a GPT trained from zero on Arabic Wikipedia, and my own tokenizer showing why Lebanese pays a token tax.
 
 <sub>`python` `pytorch` `numpy`</sub>
 
